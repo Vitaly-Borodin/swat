@@ -1,5 +1,5 @@
 <mat-tab-group>
   @for (tab of tabs; track $index; let idx = $index) {
-  <mat-tab label="{{tab.header}}"> Content {{idx}} </mat-tab>
+  <mat-tab label="{{tab.header}}"> {{tab.body}} </mat-tab>
   }
 </mat-tab-group>

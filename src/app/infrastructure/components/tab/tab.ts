@@ -10,6 +10,7 @@ import { TabBody } from "./models/tabBody.model";
   templateUrl: "tab.html"
 })
 export class Tab {
+  // TODO: find a why to ready body from html iner chiled.
   @Input()
   tabs: TabBody[] = [];
 }
