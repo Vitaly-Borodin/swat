@@ -1,0 +1,5 @@
+<mat-tab-group>
+  @for (tabHeader of tabHeaders; track $index; let idx = $index) {
+    <mat-tab [label]="tabHeader"> Content {{idx}} </mat-tab>
+  }
+</mat-tab-group>
