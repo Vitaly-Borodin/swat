@@ -1,6 +1,7 @@
 import { Component, Input } from "@angular/core";
 
 import { MatTabsModule } from "@angular/material/tabs";
+import { TabBody } from "./models/tabBody.model";
 
 @Component({
   imports: [MatTabsModule],
@@ -10,5 +11,5 @@ import { MatTabsModule } from "@angular/material/tabs";
 })
 export class Tab {
   @Input()
-  tabHeaders: string[] = [];
+  tabs: TabBody[] = [];
 }

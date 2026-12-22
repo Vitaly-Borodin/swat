@@ -1,6 +1,7 @@
 import { Component, OnInit, signal } from "@angular/core";
 
 import { Tab } from "../../../infrastructure/components/tab/tab";
+import { TabBody } from "../../../infrastructure/components/tab/models/tabBody.model";
 
 @Component({
   imports: [Tab],
@@ -11,7 +12,13 @@ import { Tab } from "../../../infrastructure/components/tab/tab";
 export class Header implements OnInit {
   protected readonly title = signal("S.W.A.T");
 
-  public tabHeaders: string[] = ["First", "Second", "Third", "Forth"];
+  // todo: look into make this signal ass well.
+  public tabs: TabBody[] = [
+    { header: "First 1" },
+    { header: "Second 2" },
+    { header: "Third 3" },
+    { header: "Forth 4" }
+  ];
 
   public ngOnInit(): void {
     this.changeTitle();
