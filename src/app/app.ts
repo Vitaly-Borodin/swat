@@ -1,19 +1,14 @@
-import { Component, OnInit, signal } from '@angular/core';
+import { Component } from "@angular/core";
+
+import { Header } from "./presentation/header/header/header";
+import { SwatTabGroup } from "./infrastructure/components/tab-group/swat-tab-group";
+import { SwatTab } from "./infrastructure/components/tab-group/tab/swat-tab";
 
 @Component({
-  selector: 'app-root',
-  imports: [],
-  templateUrl: './app.html',
-  styleUrl: './app.scss'
+  selector: "app-root",
+  imports: [Header, SwatTabGroup, SwatTab],
+  templateUrl: "app.html",
+  styleUrl: "app.scss"
 })
-export class App implements OnInit {
-  protected readonly title = signal("S.W.A.T");
-
-  public ngOnInit(): void {
-    this.changeTitle();
-  }
-
-  public changeTitle(): void {
-    this.title.set("S.W.A.T - South West Association of Tournaments");
-  }
+export class App {
 }

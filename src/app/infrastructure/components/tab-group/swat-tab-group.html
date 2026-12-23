@@ -1,0 +1,9 @@
+<mat-tab-group class="swat-tab-group">
+
+  @for (tab of swat_tabs(); track tab) {
+    <mat-tab label="{{tab.label()}}">
+        <ng-container *ngTemplateOutlet="tab.body()"></ng-container>
+    </mat-tab>
+  }
+
+</mat-tab-group>
