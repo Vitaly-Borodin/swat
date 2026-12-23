@@ -1,9 +1,0 @@
-@use '@angular/material' as mat;
-
-// TODO: make change tab titles color and move all thing up to the header.
-:swat-tab-group {
-  @include mat.tabs-overrides((
-    active-focus-indicator-color: orange,
-    active-focus-label-text-color: #ff0,
-  ));
-}

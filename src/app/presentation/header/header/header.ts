@@ -1,10 +1,7 @@
 import { Component, OnInit, signal } from "@angular/core";
 
-import { SwatTabGroup } from "../../../infrastructure/components/tab-group/swat-tab-group";
-import { SwatTab } from "../../../infrastructure/components/tab-group/tab/swat-tab";
-
 @Component({
-  imports: [SwatTabGroup, SwatTab],
+  imports: [],
   selector: "header",
   styleUrl: "header.scss",
   templateUrl: "header.html",
