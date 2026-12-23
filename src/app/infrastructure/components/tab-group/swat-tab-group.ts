@@ -11,6 +11,5 @@ import { SwatTab } from "./tab/swat-tab";
   templateUrl: "swat-tab-group.html"
 })
 export class SwatTabGroup {
-
   protected readonly swat_tabs = contentChildren(SwatTab);
 }

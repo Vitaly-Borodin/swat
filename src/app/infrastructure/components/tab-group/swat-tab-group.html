@@ -1,11 +1,8 @@
-<mat-tab-group>
+<mat-tab-group class="swat-tab-group">
 
-  @for (tab of swat_tabs(); track tab; let idx = $index) {
-  <mat-tab label="{{tab.label()}}">
-      <ng-container *ngTemplateOutlet="tab.body()"></ng-container>
-      <!--
-      Test {{idx}}
-      -->
+  @for (tab of swat_tabs(); track tab) {
+    <mat-tab label="{{tab.label()}}">
+        <ng-container *ngTemplateOutlet="tab.body()"></ng-container>
     </mat-tab>
   }
 
